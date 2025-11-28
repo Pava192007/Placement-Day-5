@@ -10,6 +10,7 @@ class EmailService implements Sender, Receiver {
     public void send(String msg) {
         System.out.println("Email Sent: " + msg);
     }
+
     public void receive(String msg) {
         System.out.println("Email Received: " + msg);
     }
@@ -21,10 +22,8 @@ class SMSService implements Sender {
     }
 }
 
-public class MessagingMain {
+public class Main {
     public static void main(String[] args) {
-        Sender sender;
-        Receiver receiver;
 
         System.out.println("Testing Email Service:");
         EmailService email = new EmailService();
